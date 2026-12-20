@@ -1,6 +1,7 @@
 ---
 title: "Publications"
 date: 2026-12-19
+description: "Selected publications and presentations by Raag Agrawal in prostate cancer genomics, PSMA PET imaging, and translational oncology."
 ---
 
 For a complete list, see my [Google Scholar profile](https://scholar.google.com/citations?user=aNm_oU4AAAAJ&hl=en).

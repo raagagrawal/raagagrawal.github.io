@@ -1,6 +1,7 @@
 ---
 title: "Research"
 date: 2026-12-19
+description: "Research on PSMA PET biology, neoadjuvant therapy response, and the microbiome in prostate cancer, using whole-genome sequencing and multi-omics."
 ---
 
 My research in the [Boutros Lab](https://www.uclahealth.org/departments/urology/iuo/research/faculty-labs/dr-paul-boutros-lab) at UCLA focuses on understanding the molecular heterogeneity of prostate cancer to improve risk stratification and treatment. I use integrative genomic approaches — including whole-genome sequencing, transcriptomics, and clinical trial correlatives — to identify biomarkers with translational relevance.
