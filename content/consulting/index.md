@@ -23,7 +23,7 @@ I'm open to a limited number of consulting engagements and venture scout roles w
 ## Background
 
 - PhD in Human Genetics (UCLA, 2025); MD candidate, UCLA-Caltech MSTP (2027)
-- Publications on PSMA PET biology, neoadjuvant trial correlatives, and microbial drivers of prostate cancer in *European Urology* and *European Urology Oncology* — see [publications](/publications/)
+- Publications on PSMA PET biology, neoadjuvant trial correlatives, and microbial drivers of prostate cancer in the *Journal of Nuclear Medicine*, *European Urology*, and *European Urology Oncology* — see [publications](/publications/)
 - Contributor to open-source Nextflow genomics pipelines; single-cell work with the Human Cell Atlas at the Wellcome Sanger Institute
 - Prior industry experience at COTA, an oncology real-world data company
 - Peer reviewer for *JNCI*, *JNCI Cancer Spectrum*, and *European Urology Oncology*

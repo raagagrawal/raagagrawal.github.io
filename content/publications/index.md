@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-date: 2026-02-22
+date: 2026-12-19
 ---
 
 For a complete list, see my [Google Scholar profile](https://scholar.google.com/citations?user=aNm_oU4AAAAJ&hl=en).
@@ -8,6 +8,8 @@ For a complete list, see my [Google Scholar profile](https://scholar.google.com/
 ---
 
 ## Selected Publications
+
+**Agrawal, R.**, Albers, P., Lima, J.F., Huang, G., Mookerji, N., Pfanner, T., et al. (2026). The Molecular Hallmarks of Prostate-Specific Membrane Antigen PET Visibility in Patients with Localized Prostate Cancer. *J Nucl Med.* In press.
 
 **Agrawal, R.**, Weiner, A.B., Livingstone, J., Pooli, A., Huang, R.R., Ye, H., Sisk, A., Elashoff, D.A., Boutros, P.C., Rettig, M.B., and Reiter, R.E. (2025). Neoadjuvant Antiandrogen Therapy With or Without MEK or SRC Inhibition for Unfavorable-risk Prostate Cancer: A Phase 2 Randomized Clinical Trial. *Eur Urol Oncol.* [doi:10.1016/j.euo.2025.10.013](https://doi.org/10.1016/j.euo.2025.10.013).
 

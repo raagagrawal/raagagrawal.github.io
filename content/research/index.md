@@ -1,6 +1,6 @@
 ---
 title: "Research"
-date: 2026-02-22
+date: 2026-12-19
 ---
 
 My research in the [Boutros Lab](https://www.uclahealth.org/departments/urology/iuo/research/faculty-labs/dr-paul-boutros-lab) at UCLA focuses on understanding the molecular heterogeneity of prostate cancer to improve risk stratification and treatment. I use integrative genomic approaches — including whole-genome sequencing, transcriptomics, and clinical trial correlatives — to identify biomarkers with translational relevance.
@@ -13,7 +13,12 @@ Prostate-specific membrane antigen (PSMA) PET imaging has transformed how prosta
 
 In a study published in *European Urology*, we characterized PSMA levels as a reflection of cancer biology in treatment-naïve prostate cancer, correlating PSMA PET signal with gene expression, genomic alterations, and treatment sensitivities using a multi-omic approach. We found that PSMA expression is associated with distinct transcriptomic programs and may serve as a biomarker for treatment responsiveness beyond simply identifying disease location.
 
-**Key publication:** Weiner, A.B., **Agrawal, R.**, et al. (2024). [Molecular Hallmarks of Prostate-specific Membrane Antigen in Treatment-naïve Prostate Cancer.](https://doi.org/10.1016/j.eururo.2024.09.005) *Eur Urol.*
+Building on that work, I led a study with Dr. Adam Kinnaird at the University of Alberta examining the molecular hallmarks of PSMA PET visibility in patients with localized prostate cancer, using tumors from the Next Generation trial. This first-author paper has been accepted at the *Journal of Nuclear Medicine*.
+
+**Key publications:**
+
+- **Agrawal, R.**, Albers, P., et al. (2026). The Molecular Hallmarks of Prostate-Specific Membrane Antigen PET Visibility in Patients with Localized Prostate Cancer. *J Nucl Med.* In press.
+- Weiner, A.B., **Agrawal, R.**, et al. (2024). [Molecular Hallmarks of Prostate-specific Membrane Antigen in Treatment-naïve Prostate Cancer.](https://doi.org/10.1016/j.eururo.2024.09.005) *Eur Urol.*
 
 ---
 
